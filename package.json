@@ -1,0 +1,12 @@
+{
+  "name": "project-lab",
+  "version": "1.0.0",
+  "description": "Simple Javascript app",
+  "main": "app.js",
+  "scripts": {
+      "start": "node app.js"
+  },
+  "dependencies": {
+      "express": "^5.1.0"
+  }
+}
