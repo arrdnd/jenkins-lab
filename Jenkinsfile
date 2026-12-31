@@ -1,6 +1,9 @@
-
 pipeline {
-    agent any
+    agent {
+        docker {
+            image 'registry.local/kaniko-project/executor:debug'
+	{
+    {
 
     stages {
         stage('Checkout') {
